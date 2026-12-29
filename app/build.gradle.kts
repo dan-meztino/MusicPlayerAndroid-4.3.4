@@ -56,6 +56,6 @@ dependencies {
     implementation("androidx.media3:media3-session:1.3.1")
 
     // yt-dlp + ffmpeg bundled for Android
-    implementation("com.github.yausername.youtubedl-android:library:0.17.2")
-    implementation("com.github.yausername.youtubedl-android:ffmpeg:0.17.2")
+    implementation("io.github.junkfood02.youtubedl-android:library:0.18.1")
+    implementation("io.github.junkfood02.youtubedl-android:ffmpeg:0.18.1")
 }
